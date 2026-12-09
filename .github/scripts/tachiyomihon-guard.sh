@@ -64,6 +64,10 @@ present 'lastRequestedPage' "Page slider can buzz endlessly on a resting finger 
   "$APP/eu/kanade/presentation/reader/components/ChapterNavigator.kt"
 present 'MaterialSymbols\.Rounded\.Public' "Source toolbar WebView is no longer an always-visible globe" \
   "$APP/eu/kanade/presentation/browse/components/BrowseSourceToolbar.kt"
+present 'MaterialSymbols\.Rounded\.Public' "Reader top bar WebView is no longer a globe icon" \
+  "$APP/eu/kanade/presentation/reader/appbars/ReaderTopBar.kt"
+absent 'OverflowAction' "Reader top bar has an overflow menu again" \
+  "$APP/eu/kanade/presentation/reader/appbars/ReaderTopBar.kt"
 present 'globalSearchSources' "Global search no longer follows the sources setting" \
   "$APP/eu/kanade/tachiyomi/ui/browse/source/globalsearch/GlobalSearchViewModel.kt"
 present 'UnderlinedTextField' "Source filter text fields are boxed again" \
